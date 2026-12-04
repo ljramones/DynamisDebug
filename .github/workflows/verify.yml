@@ -35,5 +35,5 @@ jobs:
           echo "MAVEN_ARGS=--settings $repo/ci-settings.xml" >> "$GITHUB_ENV"
       - name: Install verified Dynamis release bundles
         run: bash .github/scripts/install-bundles.sh
-      - name: Verify the Debug API and core bundle
-        run: mvn -B -ntp -Dgpg.skip=true -pl dynamisdebug-api,dynamisdebug-core -am clean verify
+      - name: Verify the full reactor
+        run: mvn -B -ntp -Dgpg.skip=true clean verify

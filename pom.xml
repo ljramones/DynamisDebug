@@ -66,4 +66,12 @@
             </plugin>
         </plugins>
     </build>
+    <profiles>
+        <profile>
+            <id>lightengine</id>
+            <modules>
+                <module>dynamisdebug-bridge-lightengine</module>
+            </modules>
+        </profile>
+    </profiles>
 </project>

@@ -1,12 +1,11 @@
-package org.dynamisengine.debug.bridge.adapter;
+package org.dynamisengine.debug.bridge.lightengine;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
 import org.dynamisengine.debug.api.DebugCategory;
 import org.dynamisengine.debug.api.DebugSnapshot;
 import org.dynamisengine.debug.bridge.TelemetryAdapter;
 import org.dynamisengine.light.api.runtime.EngineStats;
-
-import java.util.LinkedHashMap;
-import java.util.Map;
 
 /**
  * Adapts {@link EngineStats} into a unified {@link DebugSnapshot}.
