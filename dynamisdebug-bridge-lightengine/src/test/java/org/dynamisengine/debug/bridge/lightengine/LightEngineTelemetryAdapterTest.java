@@ -1,9 +1,10 @@
-package org.dynamisengine.debug.bridge.adapter;
+package org.dynamisengine.debug.bridge.lightengine;
+
+import static org.junit.jupiter.api.Assertions.*;
 
 import org.dynamisengine.debug.api.DebugCategory;
 import org.dynamisengine.light.api.runtime.EngineStats;
 import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
 
 class LightEngineTelemetryAdapterTest {
 

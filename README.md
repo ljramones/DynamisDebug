@@ -120,3 +120,7 @@ drawQueue.endFrame(0.016f);
 ## License
 
 Apache 2.0
+
+## Renderer integration
+
+The renderer telemetry adapter and its tests live in `dynamisdebug-bridge-lightengine`. This module moves with the debug bridge to Layer 7 during L2. The opt-in `lightengine` Maven profile awaits the rewritten renderer’s API bundle. The integration will be updated against that bundle. Default builds and CI leave the profile inactive.

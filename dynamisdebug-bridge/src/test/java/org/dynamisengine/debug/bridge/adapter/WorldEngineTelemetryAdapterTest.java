@@ -1,16 +1,15 @@
 package org.dynamisengine.debug.bridge.adapter;
 
-import org.dynamisengine.debug.api.DebugCategory;
-import org.dynamisengine.worldengine.api.WorldEngineState;
-import org.dynamisengine.worldengine.api.telemetry.EngineTelemetry;
-import org.dynamisengine.worldengine.api.telemetry.SubsystemHealth;
-import org.dynamisengine.worldengine.api.telemetry.SubsystemTelemetry;
-import org.dynamisengine.worldengine.api.telemetry.WorldTelemetrySnapshot;
-import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.Map;
-
-import static org.junit.jupiter.api.Assertions.*;
+import org.dynamisengine.core.lifecycle.EngineTelemetry;
+import org.dynamisengine.core.lifecycle.SubsystemHealth;
+import org.dynamisengine.core.lifecycle.SubsystemTelemetry;
+import org.dynamisengine.core.lifecycle.WorldEngineState;
+import org.dynamisengine.core.lifecycle.WorldTelemetrySnapshot;
+import org.dynamisengine.debug.api.DebugCategory;
+import org.junit.jupiter.api.Test;
 
 class WorldEngineTelemetryAdapterTest {
 
