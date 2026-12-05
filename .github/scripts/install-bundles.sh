@@ -15,21 +15,3 @@ install_bundle() {
 }
 
 install_bundle ljramones/dynamis-parent v1.0.0 dynamis-parent-1.0.0 aa59dbece47f3cfc6355a8394d5295f3a96a9f95dde858fb4f503e001b824606
-install_bundle ljramones/dynamis-parent v1.0.1 dynamis-parent-1.0.1 255cb2855ca4829ac965c10b99d61c046fd1b9b4b0f46ddaaade1c54ed761bff
-install_bundle ljramones/DynamisCore maven-1.0.1 dynamis-core-1.0.1 763cba617671dcee53579637ff43522618444ff76edfdafe8f12738b13de4625
-install_bundle ljramones/vectrix v4.1.0 vectrix-4.1.0 ec7321e0e8c98859a84167aec7307f6880d1246f1b096841cee627be6c47abc8
-install_bundle ljramones/DynamicGPU v1.16.0 dynamisgpu-1.16.0 30ec8fa77d30ae0abf53fe519328ff6b2db92cab90d3a3dd471dbd5668724c64
-install_bundle ljramones/MeshForge v1.3.0 meshforge-1.3.0 74b535df7f3503427d4c56349f0954869d05a3dafc634c706d812e9ab15d1f06
-install_bundle ljramones/DynamisCollision v1.1.2 dynamis-collision-1.1.2 e8a8ccf5c5d3d397e3485a160e6b05f46231d4c8553ebe658257a664980e7b4a
-install_bundle ljramones/DynamisPhysics v0.3.1 dynamisphysics-0.3.1 7344574fa845b6ad5c4bbc6fc5c9d56f5820175dd04715c337a0fdc298198a53
-install_bundle ljramones/animis v1.0.1 animis-1.0.1 f591315bb94a20d4a2a6acd9685b596f5ccb6935efa91c01f723f464ae9d8bea
-install_bundle ljramones/DynamisECS v1.0.0 dynamis-ecs-1.0.0 41b40db706bf3873cc773b7291feaac3070b12af7b8157c11cea3ba26904054e
-install_bundle ljramones/DynamisWindow v0.1.0 dynamis-window-0.1.0 e6d2cc89d6d35b8c5cb5de3c89020f82f20a5c8cbf462bf7ae171c75846d3e45
-install_bundle ljramones/DynamisInput v1.0.0 dynamis-input-1.0.0 8ebf78379c5728d24863d03a633b824fe7d3431143c9bde31ac20f5a7652f61e
-install_bundle ljramones/DynamisAudio v0.1.0 dynamis-audio-0.1.0 9ce14e887494408ef3b9c192e6630fadc57726ead1abe7ca5c3335fc499ee69f
-install_bundle ljramones/DynamisEvent maven-1.0.0 dynamis-event-1.0.0 0dffcdcb96b3a4fba286c09ca5500f91c5b51717216e30d1ec16178faeef8035
-install_bundle ljramones/DynamisTerran v0.1.0 dynamis-terrain-0.1.0 3dccd7e27079f8e0c32a8cbdadf7a4b8cfb23b7f55aba9f552e2a0c0e9076ea3
-install_bundle ljramones/DynamisVFX v0.1.0 dynamis-vfx-0.1.0 49720dd558f2bd80cb2c497f53d224f0791492fe516a35c4f01b3c269e8e7f19
-install_bundle ljramones/DynamisSky v0.1.0 dynamis-sky-0.1.0 f9d7ef2af3b8037b9b69a7fdd4861b28f5d31e99450067f5255d1e4f35ab0ab2
-install_bundle ljramones/DynamisDebug maven-1.0.0 dynamis-debug-1.0.0 4ff19c21be374aa1812be9a16187c89bf00cdfb01966d26b88ee32a6d3493acf
-install_bundle ljramones/DynamisUI v1.0.0 dynamis-ui-1.0.0 d959ff0427680dd868331b652f10317c0b976dad8e2b2fa34cafc4d2069bfbea

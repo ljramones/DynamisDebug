@@ -6,7 +6,7 @@ Canonical debug/diagnostic coordination layer for the Dynamis engine (Layer 1).
 
 ```bash
 mvn clean install
-mvn test          # 249 tests
+mvn test
 ```
 
 ## Architecture
@@ -17,8 +17,6 @@ dynamisdebug-api      Pure contracts (no deps). Snapshots, events, queries, flag
 dynamisdebug-core     Runtime: DebugSession, DebugHistory, DebugTimeline, DebugWatchdog,
                       DebugEventBuffer, command registry, query service, snapshot aggregator.
 dynamisdebug-draw     Renderer-agnostic debug draw intent: DebugDrawQueue + convenience methods.
-dynamisdebug-bridge   Adapters + integration: TelemetryAdapter<T>, DebugBridge (frame capture
-                      orchestrator), DebugEventBusAdapter, 19 subsystem adapters across all 7 layers.
 ```
 
 ## Doctrine
@@ -39,6 +37,8 @@ DynamisDebug does NOT own:
 - Debug draw rendering (stays in DynamisLightEngine)
 - Logging framework
 - Benchmark/tracing frameworks
+
+WorldEngine owns the Layer 7 subsystem adapters and frame capture loop.
 
 ## Frame Lifecycle
 

@@ -11,11 +11,10 @@ intent, and analytical queries.
 | `dynamisdebug-api` | Pure contracts — snapshots, events, queries, flags, counters, draw commands, watchdog rules. |
 | `dynamisdebug-core` | Runtime — DebugSession, DebugHistory, DebugTimeline, DebugWatchdog, DebugAnalytics, DebugEventBuffer, query service. |
 | `dynamisdebug-draw` | Renderer-agnostic debug draw intent — DebugDrawQueue + convenience methods. |
-| `dynamisdebug-bridge` | Subsystem adapters (19) + DebugBridge frame capture orchestrator + DebugEventBusAdapter. |
 
 ## Dependency Order
 ```
-dynamisdebug-api → dynamisdebug-core / dynamisdebug-draw → dynamisdebug-bridge
+dynamisdebug-api → dynamisdebug-core / dynamisdebug-draw
 ```
 
 ## Authority Domain (registered in docs/architecture/subsystem-authority.md)
