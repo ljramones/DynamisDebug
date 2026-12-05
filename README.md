@@ -8,16 +8,15 @@ DynamisDebug does **not** own subsystem telemetry generation, rendering implemen
 
 ## Architecture
 
-Four modules, strict dependency flow:
+Three modules provide the Layer 1 observability API, runtime and draw commands.
 
 ```
 dynamisdebug-api      Pure contracts (no deps). Records, sealed draw commands, interfaces.
 dynamisdebug-core     Runtime: DebugSession, DebugHistory, DebugEventBuffer, command registry.
 dynamisdebug-draw     Renderer-agnostic debug draw: DebugDrawQueue + convenience methods.
-dynamisdebug-bridge   Integration: TelemetryAdapter<T> registry for subsystem telemetry.
 ```
 
-Dependency graph: `bridge → core → api`, `draw → api`.
+Core and draw both depend on the API.
 
 Package root: `org.dynamisengine.debug.*`
 
@@ -70,11 +69,9 @@ Requires JDK 25 with preview features. The parent POM (`dynamis-parent`) must be
 
 **`DebugDrawQueue`** — frame-scoped draw command accumulator. Single-frame commands are cleared each frame; persistent commands decay by elapsed time. Renderers consume `activeCommands()` and call `endFrame(dt)`.
 
-### Bridge (`dynamisdebug-bridge`)
+### Subsystem integration
 
-**`DebugBridge`** — subsystem telemetry adapter registry. Subsystems register `TelemetryAdapter<T>` instances to convert their telemetry into unified `DebugSnapshot` format.
-
-**`TelemetryAdapter<T>`** — generic interface: `adapt(T telemetry, frameNumber) → DebugSnapshot`.
+WorldEngine owns the Layer 7 bridge that adapts subsystem telemetry into `DebugSnapshot` and forwards it to a debug session. [WorldEngine bridge](https://github.com/ljramones/DynamisWorldEngine/tree/main/dynamisdebug-bridge)
 
 ---
 
@@ -123,4 +120,4 @@ Apache 2.0
 
 ## Renderer integration
 
-The renderer telemetry adapter and its tests live in `dynamisdebug-bridge-lightengine`. This module moves with the debug bridge to Layer 7 during L2. The opt-in `lightengine` Maven profile awaits the rewritten renderer’s API bundle. The integration will be updated against that bundle. Default builds and CI leave the profile inactive.
+WorldEngine's opt-in `lightengine` profile contains the renderer telemetry adapter and its tests. It awaits the rewritten renderer's API bundle.
